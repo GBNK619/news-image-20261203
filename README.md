@@ -1,6 +1,17 @@
-# The World Today: Thursday, 3 December 2026
+# news-image-20261203
 
-A one-page front page that sums up 3 December 2026 in a single image. Built for the make.fun bounty [news-image-20261203](https://make.fun/bounty/news-image-20261203).
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/GBNK619/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/GBNK619/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+The World Today: a one-page front page that sums up 3 December 2026 in a single image. Built for the make.fun bounty [news-image-20261203](https://make.fun/bounty/news-image-20261203).
+
+## Run it
+
+```sh
+node render.mjs   # needs playwright-core and a headless Chromium shell
+node main.ts      # validates entry.png and writes it to /output
+```
 
 ## What it is
 
@@ -22,13 +33,10 @@ All 11 scenes are original vector drawings made in HTML and inline SVG. No photo
 - `SOURCES.md`: every story with its date and at least two independent sources.
 - `LICENSE`: MIT.
 
-## Reproduce
-
-```sh
-node render.mjs   # needs playwright-core and a headless Chromium shell
-node main.ts      # validates entry.png and writes it to /output
-```
-
 ## License
 
 MIT. See LICENSE.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=7f0qee22&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
